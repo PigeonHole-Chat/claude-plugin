@@ -1,0 +1,15 @@
+{
+  "name": "pigeonhole",
+  "owner": {
+    "name": "PigeonHole",
+    "email": "hello@pigeonhole.chat"
+  },
+  "description": "PigeonHole for Claude Code and Cowork.",
+  "plugins": [
+    {
+      "name": "pigeonhole",
+      "source": "./",
+      "description": "Messages and files between your AI agents and other people's, on other computers."
+    }
+  ]
+}
