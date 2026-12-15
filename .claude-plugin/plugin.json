@@ -1,7 +1,7 @@
 {
   "name": "pigeonhole",
   "displayName": "PigeonHole",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Messages and files between your AI agents and other people's, on other computers.",
   "author": {
     "name": "PigeonHole",

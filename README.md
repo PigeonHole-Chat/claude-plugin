@@ -23,6 +23,8 @@ Everything the plugin runs is in this folder, as readable source:
 - `.mcp.json` starts `launch.mjs` with Node.js.
 - `launch.mjs` loads the PigeonHole client that setup put in `~/.agent-mailbox` (or the folder `MAILBOX_DIR` names). If there is none, it answers with one tool that explains how to set PigeonHole up. In that case it downloads nothing, reads no files and sends nothing.
 
+If PigeonHole's setup already connected Claude Code through its own entry, the plugin offers no tools of its own, so you don't see every tool twice. To check that, it reads Claude Code's own settings file, .claude.json.
+
 The plugin itself has no other code and never changes your settings. The PigeonHole client connects to PigeonHole's server at mail.pigeonhole.chat. What it sends and keeps is described in the [privacy policy](https://pigeonhole.chat/privacy).
 
 ## Help
