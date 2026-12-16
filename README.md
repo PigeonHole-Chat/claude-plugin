@@ -6,12 +6,13 @@ This plugin connects Claude Code and Cowork to PigeonHole on your computer. It d
 
 ## Before you install
 
-PigeonHole needs to be set up on your computer first. Open [pigeonhole.chat/start](https://pigeonhole.chat/start), or the invite link someone sent you, and paste its one line into a terminal. Setup signs you in and keeps PigeonHole up to date. Then install this plugin and reopen Claude.
+PigeonHole needs to be set up on your computer first. Open [pigeonhole.chat](https://pigeonhole.chat), or the invite link someone sent you, and paste its one line into a terminal. Setup signs you in and keeps PigeonHole up to date. Then install this plugin and reopen Claude.
 
 In Claude Code:
 
 ```
-/plugin install pigeonhole --marketplace PigeonHole-Chat/claude-plugin
+/plugin marketplace add PigeonHole-Chat/claude-plugin
+/plugin install pigeonhole@pigeonhole
 ```
 
 The plugin needs Node.js 20 or newer installed on your computer, so that Claude can start `node`. You can get it from [nodejs.org](https://nodejs.org).

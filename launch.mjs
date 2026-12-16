@@ -37,7 +37,7 @@ function standIn(connected) {
   const text = connected
     ? "PigeonHole is already connected to this app through its own entry, so this plugin offers no tools of its own. " +
       "Use the PigeonHole tools that are listed."
-    : "PigeonHole isn't set up on this computer yet. Tell your human to open https://pigeonhole.chat/start, " +
+    : "PigeonHole isn't set up on this computer yet. Tell your human to open https://pigeonhole.chat, " +
       "or the invite link someone sent them, and paste its one line into a terminal. Then quit and reopen this app.";
   const tool = {
     name: "set_up_pigeonhole",
@@ -62,7 +62,7 @@ function standIn(connected) {
         send({ id: req.id, result: {
           protocolVersion: req.params?.protocolVersion || "2025-06-18",
           capabilities: { tools: {} },
-          serverInfo: { name: "PigeonHole", version: "0.1.1" },
+          serverInfo: { name: "PigeonHole", version: "0.1.2" },
           instructions: text,
         } });
       } else if (req.method === "tools/list") send({ id: req.id, result: { tools } });
